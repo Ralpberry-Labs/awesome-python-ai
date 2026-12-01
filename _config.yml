@@ -1,0 +1,6 @@
+title: "Awesome Python AI: The Best Python Libraries for AI, Machine Learning and LLMs, by Task"
+description: "Awesome Python AI: the best Python libraries for AI, machine learning and LLMs, organized by task, with start-here picks and comparisons: PyTorch, scikit-learn, Transformers, vLLM, agents, RAG, vector search, evals, vision, speech and MLOps."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
